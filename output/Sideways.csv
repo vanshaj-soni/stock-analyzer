@@ -1,0 +1,4 @@
+Serial No,Stock Name,TradingView Link
+1,BHARTIARTL.NS,"=HYPERLINK(""https://www.tradingview.com/chart/?symbol=NSE:BHARTIARTL"",""Open Chart"")"
+2,TMPV.NS,"=HYPERLINK(""https://www.tradingview.com/chart/?symbol=NSE:TMPV"",""Open Chart"")"
+3,TECHM.NS,"=HYPERLINK(""https://www.tradingview.com/chart/?symbol=NSE:TECHM"",""Open Chart"")"
